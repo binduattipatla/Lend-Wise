@@ -72,7 +72,7 @@ Lend-Wise is a full-stack machine learning web application designed to assist pe
 
 ```bash
 # 1. Clone the repository
-git clone https://github.com/nithinsankarbahunadam/Lend-Wise.git
+git clone https://github.com/binduattipatla/Lend-Wise.git
 cd lend-wise
 
 # 2. Create a virtual environment
