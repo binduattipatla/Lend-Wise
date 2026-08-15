@@ -33,7 +33,7 @@ def load_private_key():
 def insert_into_snowflake(data):
     p_key = load_private_key()
     conn = snowflake.connector.connect(
-        user='NITHIN_APP_USER',
+        user='********',
         account='bj72627.us-east-2.aws',
         private_key=p_key,
         warehouse='CIBIL_WH',
